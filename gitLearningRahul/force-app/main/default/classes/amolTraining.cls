@@ -10,7 +10,7 @@ public class amolTraining {
     
     public static void myMethod()
     {
-        System.debug('Static Method');
+        System.debug('Static Method 1');
     }
     
     public void myMethod2()
