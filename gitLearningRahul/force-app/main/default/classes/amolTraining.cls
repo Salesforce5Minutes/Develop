@@ -5,7 +5,7 @@ public class amolTraining {
     
     public amolTraining(String name)
     {
-        
+       //Hello World 
     }
     
     public static void myMethod()
